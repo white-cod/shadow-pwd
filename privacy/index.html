@@ -10,27 +10,39 @@
   <body>
     <main>
       <h1>Shadow PWD privacy policy</h1>
-      <p>Effective 26 December 2026</p>
+      <p>Effective 27 December 2026</p>
       <p class="lead">Shadow PWD has no server. Its developer does not receive, collect or see your data.</p>
 
-      <h2>Data on your computer</h2>
-      <p>Your entries are kept in a vault file encrypted with your master password. App settings are stored next to it. The app contains no ads, analytics or tracking.</p>
+      <h2>Data on your device</h2>
+      <p>Your entries are kept in a vault file encrypted with your master password. App settings are stored next to it. On Android both are in the private folder of the app, which other apps cannot read and Android does not back up. The app contains no ads, analytics or tracking.</p>
+
+      <h2>Fingerprint unlock on Android</h2>
+      <p>This is optional. The app stores your master password encrypted with a key kept in the secure hardware of the phone, and Android allows the key to be used only after a fingerprint scan. The app never receives the fingerprint itself. Turning the option off deletes the stored password.</p>
+
+      <h2>Autofill on Android</h2>
+      <p>This works only if you choose Shadow PWD as the autofill service in Android.</p>
+      <ul>
+        <li>When you tap a login form, Android gives Shadow PWD the structure of that screen. The app uses it on the phone to find the login fields and the name of the app or website. It is not stored or sent anywhere.</li>
+        <li>A login, password or one-time code goes into the form only after you unlock the vault.</li>
+        <li>If you choose an entry for an app, Shadow PWD remembers that choice on the phone together with the name and signature of the app.</li>
+        <li>To check that an app is what it claims to be, Shadow PWD reads the names and signatures of apps on the phone. They are not sent anywhere.</li>
+      </ul>
 
       <h2>Google user data</h2>
       <p>This applies only if you connect Google Drive in the app.</p>
       <ul>
         <li><strong>What is accessed.</strong> The vault files Shadow PWD created in your Google Drive, their names, dates and checksums, and the email address of the connected account. The app uses the <strong>drive.file</strong> permission and cannot see your other files.</li>
         <li><strong>How it is used.</strong> To upload, download and merge your encrypted vault, and to show you which account is connected. Nothing else.</li>
-        <li><strong>How it is stored.</strong> The encrypted vault is in your Google Drive and on your computer. The email address is in the app settings on your computer. The sign-in token is in the credential store of your operating system.</li>
-        <li><strong>Who it is shared with.</strong> Nobody. The app talks to Google directly from your computer. Data is not sold, not used for advertising and not used to train AI models.</li>
-        <li><strong>How it is protected.</strong> The vault is encrypted on your computer before upload, and all connections use HTTPS. Google does not receive your master password.</li>
+        <li><strong>How it is stored.</strong> The encrypted vault is in your Google Drive and on your devices. The email address is in the app settings on each device. On a computer the sign-in token is in the credential store of the operating system. On Android signing in is handled by Google Play services, and the app keeps a short-lived token in memory only.</li>
+        <li><strong>Who it is shared with.</strong> Nobody. The app talks to Google directly from your device. Data is not sold, not used for advertising and not used to train AI models.</li>
+        <li><strong>How it is protected.</strong> The vault is encrypted on your device before upload, and all connections use HTTPS. Google does not receive your master password.</li>
       </ul>
       <p>Shadow PWD's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
       <h2>Keeping and deleting data</h2>
       <ul>
         <li>Your data stays until you delete it.</li>
-        <li>Disconnecting a vault in the app stops its sync and removes its connected account from the settings. Disconnecting the last vault also deletes the sign-in token from your computer. The file in Google Drive stays.</li>
+        <li>Disconnecting a vault in the app stops its sync and removes its connected account from the settings. On a computer, disconnecting the last vault also deletes the sign-in token. The file in Google Drive stays.</li>
         <li>You can delete the vault file in Google Drive at any time, and withdraw access on your <a href="https://myaccount.google.com/connections">Google Account connections page</a>.</li>
       </ul>
 
