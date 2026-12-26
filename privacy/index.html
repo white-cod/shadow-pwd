@@ -22,9 +22,10 @@
       <h2>Autofill on Android</h2>
       <p>This works only if you choose Shadow PWD as the autofill service in Android.</p>
       <ul>
-        <li>When you tap a login form, Android gives Shadow PWD the structure of that screen. The app uses it on the phone to find the login fields and the name of the app or website. It is not stored or sent anywhere.</li>
+        <li>When you tap a login form, Android gives Shadow PWD the structure of that screen. The app uses it on the phone to find the login fields and the name of the app or website. It is not stored or sent anywhere, unless you save a login as described below.</li>
         <li>A login, password or one-time code goes into the form only after you unlock the vault.</li>
-        <li>If you choose an entry for an app, Shadow PWD remembers that choice on the phone together with the name and signature of the app.</li>
+        <li>When you sign in with something you typed, Android asks whether to save it. If you agree, Shadow PWD receives the login and password from the form. They are written to your encrypted vault only after you unlock it and confirm; otherwise they are discarded. If the vault is connected to Google Drive, the saved entry is synced with it like any other.</li>
+        <li>If you choose or save an entry for an app, Shadow PWD remembers that choice on the phone together with the name and signature of the app.</li>
         <li>To check that an app is what it claims to be, Shadow PWD reads the names and signatures of apps on the phone. They are not sent anywhere.</li>
       </ul>
 
