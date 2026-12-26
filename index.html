@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shadow PWD, a password manager that keeps your vault with you</title>
+    <meta name="description" content="Shadow PWD is a desktop password manager. Your passwords stay in one encrypted file that you own.">
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <header><img src="logo.svg" alt=""><h1>Shadow PWD</h1></header>
+      <p class="lead">A desktop password manager. Your passwords stay in one encrypted file that you own, on your own computer.</p>
+
+      <h2>What it does</h2>
+      <ul>
+        <li>Stores logins, cards, notes and documents in a standard KDBX 4 file, which KeePassXC and other apps can open too.</li>
+        <li>Generates passwords and passphrases, shows two-factor codes, and points out weak or reused passwords.</li>
+        <li>Works offline. There is no Shadow PWD account and no Shadow PWD server.</li>
+      </ul>
+
+      <h2>Why it asks for Google Drive access</h2>
+      <p>Sync is optional and off until you turn it on. If you connect Google Drive, Shadow PWD saves your encrypted vault file to your own Drive, so your other computers can open it and changes made on them can be merged.</p>
+      <p>The app asks for one permission, <strong>drive.file</strong>. It lets Shadow PWD see and change only the files it created itself or that you open with it. It cannot see the rest of your Drive.</p>
+      <p>The file is encrypted on your computer before it is uploaded. Your master password is never sent to anyone. Details are in the <a href="privacy/">privacy policy</a>.</p>
+
+      <h2>Status</h2>
+      <p>Shadow PWD is a personal project in development. There is no public download yet.</p>
+    </main>
+    <footer><a href="privacy/">Privacy policy</a><a href="https://github.com/white-cod/shadow-pwd/issues">Contact</a></footer>
+  </body>
+</html>

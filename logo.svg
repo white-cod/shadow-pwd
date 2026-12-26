@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#23252e"/><stop offset="1" stop-color="#0c0d11"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset=".62" stop-color="#f4b860" stop-opacity=".55"/><stop offset=".8" stop-color="#e8853d" stop-opacity=".16"/><stop offset="1" stop-color="#e8853d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d6"/><stop offset=".35" stop-color="#f4b860"/><stop offset="1" stop-color="#b4552a"/></linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9bf"/><stop offset="1" stop-color="#f4b860"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="216" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="146" fill="url(#rim)"/>
+  <circle cx="249" cy="263" r="138" fill="#0f1015"/>
+  <path d="M256 196a38 38 0 0 1 19 70.900l13 57.100a8 8 0 0 1-7.800 9.800h-48.400a8 8 0 0 1-7.800-9.800l13-57.100A38 38 0 0 1 256 196z" fill="url(#key)"/>
+</svg>
